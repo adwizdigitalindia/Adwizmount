@@ -1,0 +1,343 @@
+ @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Forum&display=swap');
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root{
+            --primary: #536942;
+            --secondary: #ffd936;
+            --white: #efefef;
+        }
+        body{
+            font-family: "DM sans", sans-serif;
+            color: var(--primary);
+        }
+        a{
+            text-decoration: none;
+            
+        }
+        section{
+            margin-top: 80px;
+        }
+        #main{
+            background-image: url('main.png');
+            min-height: 70vh;
+            background-position: bottom center;
+            background-size: cover;
+        }
+        .cont{
+            max-width: 1100px;
+            padding: 16px;
+            margin: auto;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-list{
+            display: flex;
+            list-style: none;
+            gap: 28px;
+            align-items: center;
+        }
+        .nav-list a{
+            color: var(--white);
+        
+        }
+        .btn{
+            padding: 12px 20px;
+            background: transparent;
+            outline: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .btn-secondary{
+            border: 2px solid var(--white);
+            color: var(--white);
+            font-weight: bold;
+        }
+        .btn-primary{
+            border: none;
+            background: var(--secondary);
+            color: var(--primary);
+        }
+        .main-cont{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 80px;
+            color: var(--white);
+        }
+        .main-cont .intro-head{
+            font-size: 50px;
+        }
+        .main-cont .main-head{
+            font-size: 110px;
+            margin-top: -20px;
+        }
+        .main-cont p {
+            max-width: 250px;
+            margin-bottom: 10px;
+        }
+        .menu-btn{
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: none;
+            width: 30px;
+        }
+
+        .sec-title h1{
+            font-size: 50px;
+            text-align: center;
+        }
+        .sec-title .line{
+            width: 150px;
+            height: 4px;
+            border: 10px;
+            background: var(--secondary);
+            margin: auto;
+        }
+
+        .services{
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .service{
+            width: 330px;
+        }
+
+        .service img {
+            max-width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: taransform 0.3s ease;
+        }
+        .service img:hover{
+            transform: scale(1.05);
+        }
+
+        #testimonial{
+            background: #f1f2fa;
+        }
+        #testimonial .cont {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 600px;
+            gap: 30px;
+            padding: 50px 16px;
+        }
+
+        #testimonial h1{
+            font-size: 30x;
+            font-family: 'forum', sans-serif;
+            text-align: center;
+        }
+
+        #testimonial .profile {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #about-us .cont{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 120px;
+        }
+
+        #about-us .cont .about.content{
+            max-width: 500px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: start;
+        }
+
+        #about-us .cont .about.content h1 {
+            font-family: 'forum' sans-serif;
+            font-size: 30px;
+        }
+
+        #questions {
+            min-height: 500px;
+            background-image: url('main-2.png');
+            background-position: bottom center;
+            background-size: cover;
+        }
+
+        #questions .cont {
+            max-width: 500px ;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+            justify-content: center;
+            height: 500px;
+            text-align: center;
+        }
+
+        #questions h1 {
+            font-size: 50px;
+        }
+
+        /* footer{
+            margin-top: -60px;
+        } */
+
+        footer .cont{
+            display: flex;
+            padding: 40px 16px;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-links {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            list-style: none;
+        }
+
+        @media screen and (max-width: 520px) {
+
+            .menu-btn{
+                display: block;
+            }
+
+            .nav-list{
+                flex-direction: column;
+                background: grey;
+                position: absolute;
+                top: 0;
+                right: -900px;
+                width: 80%;
+                height: 100vh;
+                padding-top: 80px;
+                transition: all 0.3s ease;
+            }
+
+            .nav-list.active{
+                right: 0;
+            }
+
+            .nav-list li:not(:last-child){
+                text-align: left;
+                width: 100%;
+                padding: 10px 30px;
+                border-bottom: 1px solid var(--white);
+            }
+
+            #about-us .cont {
+                flex-direction: column;
+                gap: 30px;
+            }
+ 
+            footer .cont {
+                flex-direction: column;
+                gap: 16px;
+            }
+        }
+
+
+/* Page headers */
+.page-header {
+  text-align: center;
+  padding: 100px 16px 50px;
+  background: #abe87d;
+}
+
+.page-header h1 {
+  font-size: 48px;
+  color: var(--primary);
+}
+
+.page-header p {
+  color: #555;
+}
+
+/* About Page */
+.about-page .cont {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.about-page img {
+  max-width: 450px;
+  border-radius: 10px;
+}
+
+/* Services Page */
+.services-page .cont {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  width: 320px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Contact Page */
+.contact-grid {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+#formMsg {
+  margin-top: 10px;
+  font-size: 14px;
+}
